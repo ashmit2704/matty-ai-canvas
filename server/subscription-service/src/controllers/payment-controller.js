@@ -46,7 +46,7 @@ exports.createOrder = async (req, res) => {
               currency_code: "USD",
               value: "500",
             },
-            description: "Canva Premium Membership",
+            description: "Matty AI Premium Membership",
           },
         ],
         application_context: {

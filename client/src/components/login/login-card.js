@@ -10,7 +10,7 @@ function LoginCard() {
       <div className="space-y-8">
         <div className="text-center">
           <h3 className="text-2xl font-bold text-gray-800">Jump back in!</h3>
-          <p className="mt-3 text-gray-500">Sign in to continue to Canva</p>
+          <p className="mt-3 text-gray-500">Sign in to continue to Matty AI</p>
         </div>
         <Button
           variant={"outline"}

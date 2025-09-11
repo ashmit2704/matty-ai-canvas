@@ -123,7 +123,13 @@
 
 /* Header gradient background */
 .header-gradient {
-  background: linear-gradient(90deg, #0099ff 0%, #4c6fff 100%);
+  background: linear-gradient(90deg, #a17bb9 0%, #431c52 100%);
+}
+
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 600;
+  font-style: italic;
 }
 
 /* Sidebar styles */

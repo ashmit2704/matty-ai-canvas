@@ -79,13 +79,7 @@ function Header() {
     <header className="header-gradient header flex items-center justify-between px-4 h-14">
       <div className="flex items-center space-x-2">
         <Link href={"/"}>
-          <Image
-            src="https://static.canva.com/web/images/856bac30504ecac8dbd38dbee61de1f1.svg"
-            alt="canva"
-            width={70}
-            height={30}
-            priority
-          />
+          <h1 className="pacifico-regular text-2xl">Matty</h1>
         </Link>
         <DropdownMenu>
           <DropdownMenuTrigger asChild="true">

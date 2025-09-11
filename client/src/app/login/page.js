@@ -19,13 +19,7 @@ function Login() {
         }}
       />
       <div className="absolute top-4 left-4 z-10">
-        <Image
-          src="https://static.canva.com/web/images/856bac30504ecac8dbd38dbee61de1f1.svg"
-          alt="canva"
-          width={90}
-          height={30}
-          priority
-        />
+        <h1 className="pacifico-regular text-2xl text-white">Matty</h1>
       </div>
       <div className="relative z-10 flex items-center justify-center min-h-screen">
         <LoginCard />

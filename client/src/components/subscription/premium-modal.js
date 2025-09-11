@@ -96,11 +96,11 @@ function SubscriptionModal({ isOpen, onClose }) {
                 <DialogTitle
                   className={"text-2xl font-bold mb-4 flex items-center"}
                 >
-                  Upgrade To Canva Premium
+                  Upgrade To Matty AI Premium
                 </DialogTitle>
                 <p className="text-sm mb-4">
                   Upgrade to{" "}
-                  <span className="font-semibold">Canva Premium</span> and
+                  <span className="font-semibold">Matty AI Premium</span> and
                   create quality design together
                 </p>
                 <div className="space-y-4">
