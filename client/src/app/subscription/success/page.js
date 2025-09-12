@@ -11,8 +11,7 @@ function SubscriptionSuccess() {
   const [status, setStatus] = useState("processing");
 
   useEffect(() => {
-    const query = new URLSearchParams(window.location.search);
-    const orderId = query.get("token");
+    const orderId = searchParams.get("token");
 
     const processPayment = async () => {
       try {
