@@ -9,7 +9,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const corsOptions = {
-  origin: ['http://localhost:3000', 'http://localhost:3001'], // Add your frontend URLs
+  origin: ['http://localhost:3000', 'http://localhost:3001', "https://matty-ai-canvas-2gx5.vercel.app"], // Add your frontend URLs
   credentials: true, // Allow credentials (cookies, authorization headers, etc)
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
